@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/amitkc50/InternetManager-releases/a0fa4b60c11800056229c706278a852e4c71e153/InternetManager.apk",
+  "sha256": "e534d9c08be174879b1c2055376fe4a0d4a3a25fb4b6d8149b0f9497f0978353",
+  "size": 1252700,
+  "notes": "Add auto-update and private-source / public-releases pipeline"
+}
