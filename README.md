@@ -2,7 +2,7 @@
 
 # Internet Manager for Android
 
-**Latest version: v1.0.1**
+**Latest version: v1.0.3**
 
 ### [⬇ Download the APK](https://raw.githubusercontent.com/amitkc50/InternetManager-releases/main/InternetManager.apk)
 

@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.1",
-  "apkUrl": "https://raw.githubusercontent.com/amitkc50/InternetManager-releases/a0fa4b60c11800056229c706278a852e4c71e153/InternetManager.apk",
-  "sha256": "e534d9c08be174879b1c2055376fe4a0d4a3a25fb4b6d8149b0f9497f0978353",
-  "size": 1252700,
-  "notes": "Add auto-update and private-source / public-releases pipeline"
+  "versionCode": 3,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/amitkc50/InternetManager-releases/ead69990eddc91ea60f33e5decfd09af535bed2b/InternetManager.apk",
+  "sha256": "f637dcee01922f71326f83fad4f678dd746201f3fd1a3f986a60fbee851d2c79",
+  "size": 2246238,
+  "notes": "Fix build: fetch the VPN tunnel library by exact commit ID"
 }
